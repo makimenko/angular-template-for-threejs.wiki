@@ -1,1 +1,1 @@
-[GitHub](https://github.com/makimenko) [LinkedId](https://www.linkedin.com/in/mihailsakimenko) [Facebook](https://www.facebook.com/mihail.akimenko.9)
+[GitHub](https://github.com/makimenko) | [LinkedId](https://www.linkedin.com/in/mihailsakimenko) | [Facebook](https://www.facebook.com/mihail.akimenko.9)
