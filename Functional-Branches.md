@@ -2,7 +2,7 @@ These branches are based on two or more core branches with business functionalit
 
 ## [material-admin](https://github.com/makimenko/angular-template-for-dummies/tree/material-admin)
 
-<a href="https://raw.githubusercontent.com/makimenko/files/master/angular-template-for-dummies/images/material-admin.gif"><img align="right" width="250" padding="5" src="https://raw.githubusercontent.com/makimenko/files/master/angular-template-for-dummies/images/material-admin.gif"/></a>
+<a href="https://raw.githubusercontent.com/makimenko/angular-template-for-dummies.wiki/master/images/material-admin.gif"><img align="right" width="250" padding="5" src="https://raw.githubusercontent.com/makimenko/angular-template-for-dummies.wiki/master/images/material-admin.gif"/></a>
 
 
 [master] + [material] branch extended by:
