@@ -1,5 +1,3 @@
-# Angular Template For Dummies
-
 The goals of this Git repository:
 - simplify new startup projects development
 - try to keep it simple (focus on single feature/technology in each branch)
