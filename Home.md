@@ -1,10 +1,5 @@
-The goals of this Git repository are:
-- simplify startup of a new projects
-- try to keep code simple and clean (focus on single feature/technology in each branch)
-- learn and pre-create projects with frequently used technologies
-- create an advanced project startup via combining of two or more branches into single (use git rebase/merge/cherry pick etc features)
-- see what has changed in order to enable required functionality (via branch diffs)
-
-The repository includes multiple branches and each branch represents set of functionalities. 
-Such approach allows seeing what has changed (using Git branch diffs) in order to make it work. In addition to Git diff, it is possible to use Git patch, cherry pick etc to combine multiple starters.  
-
+The goals of this Git repository:
+- Simplify new web project development with Angular and modern 3D engine [Three.js](https://threejs.org)
+- This template project can be quickly used as base instead of wasting hours of going through building instructions
+- SceneComponent with basic usage of scene, camera, lights, axis helper, raytracer, renderer and collada model
+- Enabled possibility to use non-moduled three.js code (eg OrbitControls and ColladaLoader). Some additional info: the things in threejs/examples/js/ haven't been transformed to support modules yet, this makes them currently unusable from within environment such as Angular, more info: [threejs issue #9562](https://github.com/mrdoob/three.js/issues/9562). But nothing is not possible and sample includes one of working workarounds.
